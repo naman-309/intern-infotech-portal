@@ -1,4 +1,4 @@
-# Intern Infotech — Software Engineering Coaching Institute Portal
+# Intern Infotech — Software Engineering Coaching Institute Portal Demo 
 
 > **System Lead & Architecture:** Built & Architected with precision by **`dev@nkkr`**  
 > **Institute Operating Hours:** 7:00 AM – 7:00 PM Open Daily (Offline Engineering Campus, Indore)
